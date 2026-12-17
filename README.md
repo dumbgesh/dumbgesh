@@ -10,5 +10,7 @@ lately, i've been exploring **ai, ml engineering and software development.**
 **currently building:**
 
 [**err-india**](https://github.com/dumbgesh/err-india) - air quality monitoring and forecasting for india.
+[**42**](https://github.com/dumbgesh/42) - my learning notes and logs.
+
 
 connect w **durgesh** via [email](mailto:mishradurgeshpranendra@gmail.com), [linkedin](https://linkedin.com/in/dumbgesh) and connect w **dumbgesh** via [instagram](https://www.instagram.com/dumbgesh/)
